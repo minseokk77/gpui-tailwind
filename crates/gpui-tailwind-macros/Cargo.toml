@@ -5,7 +5,8 @@ edition.workspace = true
 license.workspace = true
 repository.workspace = true
 authors.workspace = true
-description = "gpui-tailwind용 컴파일 타임 0-overhead Tailwind 클래스 검증 및 코드 생성 proc-macro 크레이트"
+readme = "../../README.md"
+description = "Zero-overhead compile-time Tailwind CSS tw!() and tw_validate!() proc-macros for GPUI"
 keywords = ["gpui", "tailwind", "macro", "ui", "gui"]
 categories = ["gui", "development-tools::procedural-macro-helpers"]
 

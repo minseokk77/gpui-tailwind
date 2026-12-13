@@ -6,7 +6,7 @@ license.workspace = true
 repository.workspace = true
 authors.workspace = true
 readme = "../../README.md"
-description = "WebView2 없이 Tailwind CSS 유틸리티·Grid·상태 접두사·반응형·애니메이션·의사요소·backdrop-blur·컴파일타임 tw!() 매크로를 GPUI에 제공하는 순수 Rust 라이브러리"
+description = "Pure Rust Tailwind CSS utilities, CSS Grid, interactive/responsive/dark prefixes, animations, pseudo-elements, Win32 Gaussian backdrop-blur, and compile-time tw!() macro for GPUI"
 keywords = ["gpui", "tailwind", "ui", "blur", "desktop"]
 categories = ["gui"]
 
@@ -14,7 +14,7 @@ categories = ["gui"]
 gpui = "0.2.2"
 image = { version = "0.25", default-features = false }
 smallvec = "1"
-gpui-tailwind-macros = { version = "0.2.0", path = "../gpui-tailwind-macros" }
+gpui-tailwind-macros = { version = "0.2.1", path = "../gpui-tailwind-macros" }
 
 [target.'cfg(windows)'.dependencies]
 windows = { version = "0.62.2", features = [
