@@ -1,10 +1,10 @@
-//! # vesper-gpui-tw
+//! # gpui-tailwind
 //!
 //! WebView2 없이 Tailwind CSS 유틸리티(Flex/Grid, 타이포그래피, 분수 폭, 상태 접두사,
 //! 반응형·다크모드, Transform, 필터, 애니메이션·트랜지션, 의사 요소·셀렉터, OS별 백드롭 블러,
 //! 컴파일 타임 `tw!()` 매크로)를 GPUI에 직접 적용하는 순수 Rust 라이브러리입니다.
 
-extern crate self as vesper_gpui_tw;
+extern crate self as gpui_tailwind;
 
 pub mod backdrop;
 pub mod colors;
@@ -53,7 +53,7 @@ pub use motion::{
 pub use pseudo::{
     PseudoSplit, TwItemState, TwSelector, resolve_item_classes, split_pseudo_elements, tw_div,
 };
-pub use vesper_gpui_tw_macros::{tw, tw_validate};
+pub use gpui_tailwind_macros::{tw, tw_validate};
 
 #[cfg(test)]
 mod tests {

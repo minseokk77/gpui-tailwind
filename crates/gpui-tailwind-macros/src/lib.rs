@@ -1,4 +1,4 @@
-//! `vesper-gpui-tw`용 컴파일 타임 프로크 매크로 크레이트입니다.
+//! `gpui-tailwind`용 컴파일 타임 프로크 매크로 크레이트입니다.
 //!
 //! - `tw!(el, "flex flex-col gap-2 hover:bg-zinc-800")`:
 //!   컴파일 타임에 Tailwind 클래스를 검증(오타 시 즉시 컴파일 에러)하고,
@@ -202,14 +202,14 @@ fn append_style_chain(mut acc: String, tokens: &[&str]) -> String {
 
     if has_gradient_or_filter {
         let joined = tokens.join(" ");
-        return format!("::vesper_gpui_tw::parser::apply_classes({acc}, {joined:?})");
+        return format!("::gpui_tailwind::parser::apply_classes({acc}, {joined:?})");
     }
 
     for &tok in tokens {
         if let Some(call) = direct_gpui_method(tok) {
             if !fallback_runtime.is_empty() {
                 let joined = fallback_runtime.join(" ");
-                acc = format!("::vesper_gpui_tw::parser::apply_classes({acc}, {joined:?})");
+                acc = format!("::gpui_tailwind::parser::apply_classes({acc}, {joined:?})");
                 fallback_runtime.clear();
             }
             acc.push_str(&call);
@@ -220,7 +220,7 @@ fn append_style_chain(mut acc: String, tokens: &[&str]) -> String {
 
     if !fallback_runtime.is_empty() {
         let joined = fallback_runtime.join(" ");
-        acc = format!("::vesper_gpui_tw::parser::apply_classes({acc}, {joined:?})");
+        acc = format!("::gpui_tailwind::parser::apply_classes({acc}, {joined:?})");
     }
 
     acc
@@ -440,7 +440,7 @@ fn validate_token(token: &str) -> Result<(), String> {
                     || (p.starts_with("has-[") && p.ends_with(']'));
                 if !ok_prefix {
                     return Err(format!(
-                        "vesper-gpui-tw: 알 수 없는 접두사 '{p}' (토큰: '{token}')"
+                        "gpui-tailwind: 알 수 없는 접두사 '{p}' (토큰: '{token}')"
                     ));
                 }
             }
@@ -545,6 +545,6 @@ fn validate_token(token: &str) -> Result<(), String> {
     }
 
     Err(format!(
-        "vesper-gpui-tw: 알 수 없거나 오타가 있는 Tailwind 클래스 '{token}'"
+        "gpui-tailwind: 알 수 없거나 오타가 있는 Tailwind 클래스 '{token}'"
     ))
 }

@@ -1,7 +1,7 @@
 [workspace]
 members = [
-    "crates/vesper-gpui-tw-macros",
-    "crates/vesper-gpui-tw",
+    "crates/gpui-tailwind-macros",
+    "crates/gpui-tailwind",
 ]
 resolver = "2"
 
@@ -9,5 +9,5 @@ resolver = "2"
 version = "0.2.0"
 edition = "2024"
 license = "MIT"
-repository = "https://github.com/minseokk77/vesper-gpui-tw"
+repository = "https://github.com/minseokk77/gpui-tailwind"
 authors = ["minseokk77"]

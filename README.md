@@ -1,6 +1,6 @@
-# vesper-gpui-tw
+# gpui-tailwind
 
-WebView2 없이 **Tailwind CSS** 유틸리티 문법을 **GPUI (`gpui 0.2.2`)** 네이티브 요소에 직접 적용할 수 있는 순수 Rust 크레이트 워크스페이스입니다. (`vesper-gpui-tw` + 컴파일 타임 프로크 매크로 `vesper-gpui-tw-macros`)
+WebView2 없이 **Tailwind CSS** 유틸리티 문법을 **GPUI (`gpui 0.2.2`)** 네이티브 요소에 직접 적용할 수 있는 순수 Rust 크레이트 워크스페이스입니다. (`gpui-tailwind` + 컴파일 타임 프로크 매크로 `gpui-tailwind-macros`)
 
 ## 주요 기능
 
@@ -20,14 +20,14 @@ WebView2 없이 **Tailwind CSS** 유틸리티 문법을 **GPUI (`gpui 0.2.2`)** 
 ```toml
 [dependencies]
 gpui = "0.2.2"
-vesper-gpui-tw = { git = "https://github.com/minseokk77/vesper-gpui-tw", tag = "v0.2.0" }
+gpui-tailwind = { git = "https://github.com/minseokk77/gpui-tailwind", tag = "v0.2.0" }
 ```
 
 ## 빠른 사용 예시
 
 ```rust
 use gpui::{InteractiveElement, StatefulInteractiveElement, Styled, div};
-use vesper_gpui_tw::{TwContext, TwInteractive, TwItemState, TwSelector, TwStyled, tw, tw_div};
+use gpui_tailwind::{TwContext, TwInteractive, TwItemState, TwSelector, TwStyled, tw, tw_div};
 
 // 1. 컴파일 타임 매크로 (런타임 파싱 0%, 오타 컴파일 에러 검출)
 let card = tw!(
