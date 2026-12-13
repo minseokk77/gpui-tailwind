@@ -1,0 +1,24 @@
+[package]
+name = "vesper-gpui-tw"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+readme = "../../README.md"
+description = "WebView2 없이 Tailwind CSS 유틸리티·Grid·상태 접두사·반응형·애니메이션·의사요소·backdrop-blur·컴파일타임 tw!() 매크로를 GPUI에 제공하는 순수 Rust 라이브러리"
+keywords = ["gpui", "tailwind", "ui", "blur", "desktop"]
+categories = ["gui"]
+
+[dependencies]
+gpui = "0.2.2"
+image = { version = "0.25", default-features = false }
+smallvec = "1"
+vesper-gpui-tw-macros = { version = "0.2.0", path = "../vesper-gpui-tw-macros" }
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_WindowsAndMessaging",
+] }

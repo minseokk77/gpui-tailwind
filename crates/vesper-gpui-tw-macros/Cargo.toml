@@ -1,0 +1,13 @@
+[package]
+name = "vesper-gpui-tw-macros"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+description = "vesper-gpui-tw용 컴파일 타임 0-overhead Tailwind 클래스 검증 및 코드 생성 proc-macro 크레이트"
+keywords = ["gpui", "tailwind", "macro", "ui", "gui"]
+categories = ["gui", "development-tools::procedural-macro-helpers"]
+
+[lib]
+proc-macro = true

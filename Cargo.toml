@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "crates/vesper-gpui-tw-macros",
+    "crates/vesper-gpui-tw",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/minseokk77/vesper-gpui-tw"
+authors = ["minseokk77"]
